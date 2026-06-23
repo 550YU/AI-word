@@ -1,0 +1,2 @@
+# AI-word
+beginner
